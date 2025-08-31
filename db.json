@@ -1,0 +1,87 @@
+{  "stories": [
+	{
+		"id": 1,
+		"title": "Story Title 1",
+		"date": "2023-01-01",
+		"content": "Lorem ipsum dolor sit amet consectetur adipisicing elit.",
+		"category": "Life"
+	},
+	{
+		"id": 2,
+		"title": "Story Title 2",
+		"date": "2023-02-01",
+		"content": "Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+		"category": "Technology"
+	},
+	{
+		"id": 3,
+		"title": "Story Title 1",
+		"date": "2023-01-01",
+		"content": "Lorem ipsum dolor sit amet consectetur adipisicing elit.",
+		"category": "Life"
+	},
+	{
+		"id": 4,
+		"title": "Story Title 2",
+		"date": "2023-02-01",
+		"content": "Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+		"category": "Technology"
+	},
+	{
+		"id": 5,
+		"title": "Story Title 1",
+		"date": "2023-01-01",
+		"content": "Lorem ipsum dolor sit amet consectetur adipisicing elit.",
+		"category": "Life"
+	},
+	{
+		"id": 6,
+		"title": "Story Title 2",
+		"date": "2023-02-01",
+		"content": "Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+		"category": "Technology"
+	},
+	{
+		"id": 7,
+		"title": "Story Title 1",
+		"date": "2023-01-01",
+		"content": "Lorem ipsum dolor sit amet consectetur adipisicing elit.",
+		"category": "Life"
+	},
+	{
+		"id": 8,
+		"title": "Story Title 2",
+		"date": "2023-02-01",
+		"content": "Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+		"category": "Technology"
+	},
+	{
+		"id": 9,
+		"title": "Story Title 1",
+		"date": "2023-01-01",
+		"content": "Lorem ipsum dolor sit amet consectetur adipisicing elit.",
+		"category": "Life"
+	},
+	{
+		"id": 10,
+		"title": "Story Title 2",
+		"date": "2023-02-01",
+		"content": "Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+		"category": "Technology"
+	},
+	{
+		"id": 11,
+		"title": "Story Title 1",
+		"date": "2023-01-01",
+		"content": "Lorem ipsum dolor sit amet consectetur adipisicing elit.",
+		"category": "Life"
+	},
+	{
+		"id": 12,
+		"title": "Story Title 2",
+		"date": "2023-02-01",
+		"content": "Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+		"category": "Technology"
+	}
+    ]
+}

@@ -1,0 +1,64 @@
+.app-header {
+    display: flex;                   /* Use flexbox for layout */
+    align-items: center;            /* Center items vertically */
+    justify-content: center;        /* Center items horizontally */
+    padding: 10px;                  /* Add padding around header */
+    background-color: #5881ada8;      /* Light background color */
+    border-bottom: 1px solid #ccc;  /* Divider between header and content */
+}
+
+.logo-container {
+    margin-right: 15px;             /* Space between logo and text */
+}
+
+.logo {
+    width: 70px;                    /* Set the width of the logo */
+    height: 70px;                   /* Set the height of the logo */
+    border-radius: 50%;             /* Optional: Make the logo circular */
+}
+
+.header-info {
+    display: flex;                  /* Flex layout for header text */
+    flex-direction: column;         /* Stack text vertically */
+    align-items: center;            /* Center align text */
+}
+
+.website-name {
+    font-size: 24px;                /* Size of the website name */
+    margin: 0;                      /* Remove margin */
+}
+
+.slogan {
+    font-size: 16px;                /* Size of the slogan */
+    color: #555;                    /* Slogan color */
+    margin-top: 4px;                /* Space below the slogan */
+}
+
+/* Navigation Styles */
+.navbar {
+    background-color: #007bff;      /* Navbar background color */
+    padding: 10px 0;                /* Padding on the top and bottom */
+}
+
+.nav-menu {
+    list-style-type: none;           /* Remove bullet points */
+    display: flex;                   /* Horizontal layout for the nav items */
+    justify-content: center;         /* Center the nav items */
+    margin: 0;                      /* Remove default margin */
+    padding: 0;                     /* Remove default padding */
+}
+
+.nav-item {
+    margin: 0 15px;                 /* Horizontal spacing between items */
+}
+
+.nav-item a {
+    text-decoration: none;           /* Remove underline from links */
+    color: white;                   /* Link color */
+    font-weight: bold;               /* Bold text */
+}
+
+.nav-item a:hover {
+    text-decoration: underline;      /* Underline on hover */
+    color: #000000;                  /* Change color on hover */
+}

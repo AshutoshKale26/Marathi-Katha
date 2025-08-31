@@ -1,0 +1,40 @@
+<div class="container">
+
+    <!-- Sidebar -->
+  <div class="sidebar">
+    <h2>Categories</h2>
+    <ul class="category-list">
+        <li><a href="#">Category 1</a></li>
+        <li><a href="#">Category 2</a></li>
+        <li><a href="#">Category 3</a></li>
+        <li><a href="#">Category 4</a></li>
+        <li><a href="#">Category 5</a></li>
+    </ul>
+
+    <h2>Trending Stories</h2>
+    <ul class="trending-list">
+        <li><a href="#">Trending Story Title 1</a></li>
+        <li><a href="#">Trending Story Title 2</a></li>
+        <li><a href="#">Trending Story Title 3</a></li>
+        <li><a href="#">Trending Story Title 4</a></li>
+        <li><a href="#">Trending Story Title 5</a></li>
+    </ul>
+
+    <h2>New Posts</h2>
+    <ul class="new-posts-list">
+        <li><a href="#">New Post Title 1</a></li>
+        <li><a href="#">New Post Title 2</a></li>
+        <li><a href="#">New Post Title 3</a></li>
+    </ul>
+</div>
+  <!-- Card Container -->
+  <div class="story-container">
+    <h1>{{ story?.title }}</h1>
+    <p class="story-date">Published on: {{ story?.date }}</p>
+    <p class="story-content">{{ story?.content }}</p>
+    <p class="story-category">Category: <span>{{ story?.category }}</span></p>
+  </div>
+  
+
+  
+</div>

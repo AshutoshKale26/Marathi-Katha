@@ -1,0 +1,43 @@
+<div class="container">
+  <!-- Sidebar -->
+  <div class="sidebar">
+    <h2>Categories</h2>
+    <ul class="category-list">
+      <li><a href="#">Category 1</a></li>
+      <li><a href="#">Category 2</a></li>
+      <li><a href="#">Category 3</a></li>
+      <li><a href="#">Category 4</a></li>
+      <li><a href="#">Category 5</a></li>
+    </ul>
+
+    <h2>Trending Stories</h2>
+    <ul class="trending-list">
+      <li><a href="#">Trending Story Title 1</a></li>
+      <li><a href="#">Trending Story Title 2</a></li>
+      <li><a href="#">Trending Story Title 3</a></li>
+      <li><a href="#">Trending Story Title 4</a></li>
+      <li><a href="#">Trending Story Title 5</a></li>
+    </ul>
+
+    <h2>New Posts</h2>
+    <ul class="new-posts-list">
+      <li><a href="#">New Post Title 1</a></li>
+      <li><a href="#">New Post Title 2</a></li>
+      <li><a href="#">New Post Title 3</a></li>
+    </ul>
+  </div>
+
+  <!-- Stories Section -->
+  <div class="stories-container">
+    <h1>Stories</h1>
+    <div class="card-container">
+      <div class="card" *ngFor="let story of stories">
+        <h3 class="card-title">{{ story.title }}</h3>
+        <p class="card-date">Published on: {{ story.date }}</p>
+        <p class="card-excerpt">{{ story.content }}</p>
+        <button (click)="navigateToStory(story.id)" class="read-more">Read More</button>
+        <p class="card-category">Category: <span>{{ story.category }}</span></p>
+      </div>
+    </div>
+  </div>
+</div>
